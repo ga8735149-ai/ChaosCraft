@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChaosCraft — Ranks & Perks</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Chaos<span>Craft</span></a>
+      <ul class="nav-links">
+        <li><a href="#ranks" class="active">Ranks</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how">How it works</a></li>
+      </ul>
+      <div class="nav-right">
+        <a href="cart.html" class="btn btn-ghost cart-btn">
+          🛒 Cart <span class="cart-count" style="display:none">0</span>
+        </a>
+        <a href="login.html" class="btn btn-outline">Login</a>
+        <a href="register.html" class="btn btn-primary">Sign Up</a>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-badge">⚡ Instant Rank Delivery • Lifetime Access</div>
+    <h1>Chaos<span>Craft</span><br>Ranks & Perks</h1>
+    <p>Unlock exclusive ranks, custom roles, private channels and powerful perks. Upgrade your status in the community.</p>
+    <div class="hero-buttons">
+      <a href="#ranks" class="btn btn-primary">View Ranks</a>
+      <a href="#how" class="btn btn-outline">How it works</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-number">2.4k+</div>
+        <div class="stat-label">Ranks Sold</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">5</div>
+        <div class="stat-label">Rank Tiers</div>
+      </div>
+      <div class="stat">
+        <div class="stat-number">4.9★</div>
+        <div class="stat-label">Rating</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ranks">
+    <div class="container">
+      <div class="section-header">
+        <h2>Choose Your Rank</h2>
+        <p>Each rank comes with exclusive perks and lifetime access</p>
+      </div>
+      <div class="products-grid">
+
+        <!-- Recruit -->
+        <div class="product-card">
+          <div class="product-image">
+            <span class="emoji">⚔️</span>
+          </div>
+          <div class="product-body">
+            <h3>Recruit</h3>
+            <ul class="perks-list">
+              <li>Custom Recruit role</li>
+              <li>Access to Recruit lounge</li>
+              <li>Basic chat colors</li>
+              <li>Welcome package</li>
+            </ul>
+            <div class="product-footer">
+              <div class="price">$4.99</div>
+              <button class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem" onclick="addToCart('recruit','Recruit Rank',4.99,'⚔️')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- VIP -->
+        <div class="product-card">
+          <div class="product-image">
+            <span class="emoji">💎</span>
+            <span class="tag">Popular</span>
+          </div>
+          <div class="product-body">
+            <h3>VIP</h3>
+            <ul class="perks-list">
+              <li>Everything in Recruit</li>
+              <li>VIP role + color</li>
+              <li>Exclusive VIP channels</li>
+              <li>Priority support</li>
+              <li>Custom emoji slot</li>
+            </ul>
+            <div class="product-footer">
+              <div class="price">$9.99</div>
+              <button class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem" onclick="addToCart('vip','VIP Rank',9.99,'💎')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- MVP -->
+        <div class="product-card">
+          <div class="product-image">
+            <span class="emoji">🔥</span>
+          </div>
+          <div class="product-body">
+            <h3>MVP</h3>
+            <ul class="perks-list">
+              <li>Everything in VIP</li>
+              <li>MVP role + special badge</li>
+              <li>Private MVP lounge</li>
+              <li>2x custom emojis</li>
+              <li>Early access to events</li>
+            </ul>
+            <div class="product-footer">
+              <div class="price">$14.99</div>
+              <button class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem" onclick="addToCart('mvp','MVP Rank',14.99,'🔥')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Elite -->
+        <div class="product-card">
+          <div class="product-image">
+            <span class="emoji">👑</span>
+            <span class="tag">Best Value</span>
+          </div>
+          <div class="product-body">
+            <h3>Elite</h3>
+            <ul class="perks-list">
+              <li>Everything in MVP</li>
+              <li>Elite role + animated badge</li>
+              <li>Exclusive Elite voice channels</li>
+              <li>Custom nickname color</li>
+              <li>Monthly giveaways entry</li>
+              <li>Priority queue in events</li>
+            </ul>
+            <div class="product-footer">
+              <div class="price">$24.99</div>
+              <button class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem" onclick="addToCart('elite','Elite Rank',24.99,'👑')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Legend -->
+        <div class="product-card">
+          <div class="product-image">
+            <span class="emoji">🌑</span>
+            <span class="tag">Top Tier</span>
+          </div>
+          <div class="product-body">
+            <h3>Legend</h3>
+            <ul class="perks-list">
+              <li>Everything in Elite</li>
+              <li>Legend role + unique effects</li>
+              <li>Private Legend HQ channel</li>
+              <li>Custom role icon</li>
+              <li>Direct staff contact</li>
+              <li>Lifetime all future perks</li>
+              <li>Name on Hall of Fame</li>
+            </ul>
+            <div class="product-footer">
+              <div class="price">$39.99</div>
+              <button class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem" onclick="addToCart('legend','Legend Rank',39.99,'🌑')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Custom Perk Pack -->
+        <div class="product-card">
+          <div class="product-image">
+            <span class="emoji">🎁</span>
+          </div>
+          <div class="product-body">
+            <h3>Custom Perk Pack</h3>
+            <ul class="perks-list">
+              <li>Choose any 3 perks</li>
+              <li>Custom role name</li>
+              <li>1 exclusive channel access</li>
+              <li>Priority support for 30 days</li>
+            </ul>
+            <div class="product-footer">
+              <div class="price">$7.99</div>
+              <button class="btn btn-primary" style="padding:8px 14px;font-size:0.85rem" onclick="addToCart('custom','Custom Perk Pack',7.99,'🎁')">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why ChaosCraft Ranks?</h2>
+        <p>Real perks that make a difference in the community</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature">
+          <div class="feature-icon">⚡</div>
+          <h3>Instant Delivery</h3>
+          <p>Your rank is applied within minutes after purchase. No waiting.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🔒</div>
+          <h3>Lifetime Access</h3>
+          <p>Buy once, keep forever. All ranks are permanent.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🎨</div>
+          <h3>Exclusive Looks</h3>
+          <p>Custom roles, colors, badges and channels only rank holders can access.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🏆</div>
+          <h3>Status & Recognition</h3>
+          <p>Stand out in the server and get priority in events and giveaways.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="container">
+      <div class="section-header">
+        <h2>How it works</h2>
+        <p>Get your rank in 3 simple steps</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>Choose a Rank</h3>
+          <p>Pick the rank or perk pack that fits what you want.</p>
+        </div>
+        <div class="step">
+          <h3>Add to Cart & Checkout</h3>
+          <p>Complete the purchase (demo mode for now).</p>
+        </div>
+        <div class="step">
+          <h3>Receive Your Rank</h3>
+          <p>We apply the role and perks to your Discord account instantly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Ready to claim your rank?</h2>
+    <p>Join the ChaosCraft elite and unlock exclusive perks today.</p>
+    <a href="#ranks" class="btn btn-primary" style="padding:14px 28px;font-size:1.05rem">View All Ranks →</a>
+  </section>
+
+  <footer>
+    <p>© 2026 ChaosCraft. All rights reserved.</p>
+    <p style="margin-top:8px">Demo website · <a href="admin.html">Admin Panel</a> · <a href="dashboard.html">Customer Dashboard</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

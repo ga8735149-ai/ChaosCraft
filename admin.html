@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel — ChaosCraft</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="logo">Chaos<span>Craft</span> <span style="font-size:0.7rem;background:var(--red);padding:2px 8px;border-radius:4px;margin-left:8px">ADMIN</span></a>
+      <div class="nav-right">
+        <a href="index.html" class="btn btn-outline">View Store</a>
+        <button class="btn btn-ghost" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="dashboard-layout">
+    <aside class="sidebar">
+      <div class="sidebar-title">Admin</div>
+      <ul class="sidebar-nav">
+        <li><a href="admin.html" class="active">📊 Dashboard</a></li>
+        <li><a href="#">📦 Products</a></li>
+        <li><a href="#">🧾 Orders</a></li>
+        <li><a href="#">👥 Customers</a></li>
+        <li><a href="#">⚙️ Settings</a></li>
+      </ul>
+    </aside>
+
+    <main class="main-content">
+      <h1 class="page-title">Admin Dashboard</h1>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="label">Total Revenue</div>
+          <div class="value">$8,420</div>
+        </div>
+        <div class="stat-card">
+          <div class="label">Orders (This Month)</div>
+          <div class="value">146</div>
+        </div>
+        <div class="stat-card">
+          <div class="label">Active Rank Holders</div>
+          <div class="value">892</div>
+        </div>
+        <div class="stat-card">
+          <div class="label">Products</div>
+          <div class="value">6</div>
+        </div>
+      </div>
+
+      <h2 style="font-size:1.2rem;margin-bottom:16px">Recent Orders</h2>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Customer</th>
+              <th>Items</th>
+              <th>Total</th>
+              <th>Status</th>
+              <th>Date</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#CC-1105</td>
+              <td>alex@email.com</td>
+              <td>Elite Rank</td>
+              <td>$24.99</td>
+              <td><span class="badge badge-success">Completed</span></td>
+              <td>Jul 26, 2026</td>
+            </tr>
+            <tr>
+              <td>#CC-1104</td>
+              <td>sara.k@mail.com</td>
+              <td>VIP + Custom Perk</td>
+              <td>$17.98</td>
+              <td><span class="badge badge-success">Completed</span></td>
+              <td>Jul 26, 2026</td>
+            </tr>
+            <tr>
+              <td>#CC-1103</td>
+              <td>mike.dev@x.com</td>
+              <td>Legend Rank</td>
+              <td>$39.99</td>
+              <td><span class="badge badge-pending">Processing</span></td>
+              <td>Jul 25, 2026</td>
+            </tr>
+            <tr>
+              <td>#CC-1102</td>
+              <td>luna@domain.com</td>
+              <td>MVP Rank</td>
+              <td>$14.99</td>
+              <td><span class="badge badge-success">Completed</span></td>
+              <td>Jul 25, 2026</td>
+            </tr>
+            <tr>
+              <td>#CC-1101</td>
+              <td>jordan@web.io</td>
+              <td>Recruit Rank</td>
+              <td>$4.99</td>
+              <td><span class="badge badge-red">Refunded</span></td>
+              <td>Jul 24, 2026</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2 style="font-size:1.2rem;margin:32px 0 16px">Ranks Overview</h2>
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Rank</th>
+              <th>Price</th>
+              <th>Sales</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>⚔️ Recruit</td>
+              <td>$4.99</td>
+              <td>412</td>
+              <td><span class="badge badge-success">Active</span></td>
+              <td><button class="btn btn-outline" style="padding:5px 10px;font-size:0.8rem">Edit</button></td>
+            </tr>
+            <tr>
+              <td>💎 VIP</td>
+              <td>$9.99</td>
+              <td>287</td>
+              <td><span class="badge badge-success">Active</span></td>
+              <td><button class="btn btn-outline" style="padding:5px 10px;font-size:0.8rem">Edit</button></td>
+            </tr>
+            <tr>
+              <td>🔥 MVP</td>
+              <td>$14.99</td>
+              <td>156</td>
+              <td><span class="badge badge-success">Active</span></td>
+              <td><button class="btn btn-outline" style="padding:5px 10px;font-size:0.8rem">Edit</button></td>
+            </tr>
+            <tr>
+              <td>👑 Elite</td>
+              <td>$24.99</td>
+              <td>98</td>
+              <td><span class="badge badge-success">Active</span></td>
+              <td><button class="btn btn-outline" style="padding:5px 10px;font-size:0.8rem">Edit</button></td>
+            </tr>
+            <tr>
+              <td>🌑 Legend</td>
+              <td>$39.99</td>
+              <td>47</td>
+              <td><span class="badge badge-success">Active</span></td>
+              <td><button class="btn btn-outline" style="padding:5px 10px;font-size:0.8rem">Edit</button></td>
+            </tr>
+            <tr>
+              <td>🎁 Custom Perk Pack</td>
+              <td>$7.99</td>
+              <td>134</td>
+              <td><span class="badge badge-success">Active</span></td>
+              <td><button class="btn btn-outline" style="padding:5px 10px;font-size:0.8rem">Edit</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
